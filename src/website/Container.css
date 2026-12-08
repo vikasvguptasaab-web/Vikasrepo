@@ -1,0 +1,63 @@
+body{
+    margin:0;
+    padding:0;
+}
+.Container1{
+    width:100%;
+    height:200px;
+}
+#image{
+    width:300px;
+    height:200px;
+    float:left;
+    margin-left:67px;
+}
+
+.navbar-brand {
+    font-size: 50px;
+    font-weight: bold;
+    float:left;
+    padding-left:90px;
+    text-decoration:none;
+    color:white;
+}
+
+.nav-link {
+    margin-left:100px;
+    text-decoration:none;
+    color:white;
+    font-size: 30px;
+    font-weight: bold;
+    padding-bottom: 30px;
+    float:left;
+}
+.container2{
+
+    width:210px;
+    height:350px;
+    margin:auto;
+    margin-top:-500px;
+    margin-left:500px;
+}
+.menu{
+    margin-left:0px;
+    height:600px;
+    width:200px;
+    margin-top:100px;
+}
+.menu ul {
+    font-weight:bold;
+    font-size:25px;
+    color:white;
+}
+.menu ul li{
+    text-decoration:none; 
+    margin:50px;  
+    list-style:none;
+}
+.red{
+    width:100%;
+    height:100px;
+    background-color:red;
+
+}

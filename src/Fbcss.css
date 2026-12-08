@@ -1,0 +1,135 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+.header{
+width:100%;
+height:100px;
+background-color:#47499A;
+}
+.header2{
+    width:1400px;
+    height:100px;
+    background-color:#47499A;
+    margin:auto;
+}
+.header h1{
+    font-size:62px;
+    font-family:Arial;
+    float:left;
+    padding-top:50px;
+    color:white;
+    margin:auto;
+    font-weight: bold;
+}
+.logintable{
+    color:white;
+    float:right;
+    padding-top:12px;
+}
+.logintable input[type="button"]{
+   background-color:#6471B5;
+   color: white;
+   width: 50px;
+   height: 30px;
+   font-size: 16px;
+}
+.logintable input[type="text"], .logintable input[type="password"]{
+   
+   width: 270px;
+   height: 30px;
+}
+.logintable td{
+
+    text-align: left;
+}
+.option{
+    color:#6471B5;
+}
+.maincontainer{
+    width:100%;
+    height:600px;
+    background-color:#E9EBEE;
+}
+.innercontainer{
+    width:1400px;
+    height:600px;
+    background-color:#E9EBEE;
+    margin:auto;
+}
+.leftcontainer{
+    width:700px;
+    height:600px;
+    background-color:#E9EBEE;
+    float:left;
+}
+.leftcontainer img{
+    width:180px;
+    height:404px;
+    margin-top:100px;
+    float:left;
+}
+.leftcontainer input[type="button"]{
+    width: 130px;
+    height: 40px;
+    background-color:#636CAE;
+    font-size: 18px;
+    color: white;
+}
+.data{
+    float:left;
+     margin-left: 58px;
+     margin-top: 127px;
+     text-align: left;
+}
+.data h2{
+    font-size: 30px;
+    font-weight: bold;
+    color:#636CAE;
+}
+.data h3{
+    font-size: 20px;
+    font-weight: bold;
+    color:#636CAE;
+}
+.rightcontainer{
+    width:700px;
+    height:600px;
+    background-color:#E9EBEE;
+    float:right;
+}
+.data2{
+    float:left;
+     margin-left: 108px;
+     margin-top: 87px;
+     text-align: left;
+}
+.textbox{
+        width:20px;
+        height:20px;
+
+}
+.rightspace{
+    padding-left: 103px;
+}
+.info{
+	padding-left:100px;
+}
+.info a{
+	text-decoration: none;
+}
+.footer{
+	width:1400px;
+	height:50px;
+	margin:auto;
+	color:black; 
+	margin-top:20px;
+}
+.footer table {
+	color: blue;
+}
+
+
